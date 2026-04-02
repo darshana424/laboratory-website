@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ayushman Diagnostic Center</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Background Decor -->
+    <div class="bg-decor shape-1"></div>
+    <div class="bg-decor shape-2"></div>
+    <div class="bg-decor shape-3"></div>
+
+    <!-- Hamburger Menu Button -->
+    <button id="menu-btn" class="hamburger-home hover-tooltip" data-tooltip="Home" aria-label="Toggle navigation menu">
+        <!-- Bars Icon -->
+        <svg class="icon-bars" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <!-- Close Icon -->
+        <svg class="icon-close" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+    </button>
+<!-- TOP BANNER -->
+<div class="top-banner" id="banner">
+  🎉 <strong>Grand Opening Offer:</strong> Get 20% off on all Health Packages this month!
+  <button class="banner-close" onclick="document.getElementById('banner').style.display='none'">✕</button>
+</div>
+
+    <header class="site-header">
+
+
+
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+
+
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+
+        
+        <!-- Beating Heart with Smiley -->
+        <div class="beating-heart" title="Stay happy and healthy!">
+            <svg viewBox="0 0 100 100" width="55" height="55">
+                <path d="M50 90s-40-25-40-55c0-15 12-25 25-25 11 0 15 10 15 10s4-10 15-10c13 0 25 10 25 25 0 30-40 55-40 55z" fill="#ff4d6d" />
+                <circle cx="38" cy="40" r="4.5" fill="#ffffff" />
+                <circle cx="62" cy="40" r="4.5" fill="#ffffff" />
+                <path d="M 40 55 Q 50 65 60 55" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+            </svg>
+        </div>
+
+        <div class="header-content">
+            <img src="images/logo.png" alt="Ayushman Diagnostic Center Pathsala" class="brand-img">
+        </div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h3>Menu</h3>
+            <button id="close-btn" class="close-btn">✕</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#tests" class="sidebar-link">Tests</a>
+            <a href="#contact" class="sidebar-link">Contact</a>
+            <a href="#contact" class="sidebar-link">Booking</a>
+        </nav>
+    </aside>
+
+    <!-- Sidebar Overlay -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ADDITIONAL IMPORTED SECTIONS -->
+
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <h1>Testing today for a healthier tomorrow..</h1>
+
+      <p>Advanced diagnostic testing with same-day results. Blood tests, health packages, and home collection — all at affordable prices.</p>
+      <div class="ticker-wrap">
+        <div class="ticker">
+          <span class="ticker-item">🩸 Blood Test</span>
+          <span class="ticker-item">🧪 Urine Test</span>
+          <span class="ticker-item">🔬 Sputum Test</span>
+          <span class="ticker-item">💩 Stool Test</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="ticker-item">🩸 Blood Test</span>
+          <span class="ticker-item">🧪 Urine Test</span>
+          <span class="ticker-item">🔬 Sputum Test</span>
+          <span class="ticker-item">💩 Stool Test</span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTS -->
+<section class="tests-section" id="tests">
+  <div class="tests-head">
+    <div>
+      <div class="section-tag">🧪 Our Tests</div>
+      <div class="section-title">Common Blood Tests</div>
+      <p class="section-sub">From routine checkups to specialized panels — all under one roof.</p>
+    </div>
+    <a href="#contact" class="btn-primary" style="white-space:nowrap">Book Any Test →</a>
+  </div>
+  <div class="tests-grid">
+    <div class="test-card">
+      <div class="tc-icon tc-red">🩸</div>
+      <h3>Complete Blood Count (CBC)</h3>
+      <p>Evaluates overall health and detects a wide range of disorders including anemia, infection, and more.</p>
+      <div class="tc-price">₹299</div>
+      <div class="tc-time">⏱ Report in 4–6 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-orange">🍬</div>
+      <h3>Blood Glucose (Sugar) Test</h3>
+      <p>Measures blood sugar levels to check for diabetes or monitor existing diabetic condition.</p>
+      <div class="tc-price">₹149</div>
+      <div class="tc-time">⏱ Report in 2–3 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-blue">💧</div>
+      <h3>Lipid Profile</h3>
+      <p>Checks cholesterol and triglyceride levels to assess cardiovascular risk.</p>
+      <div class="tc-price">₹399</div>
+      <div class="tc-time">⏱ Report in 4–6 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-green">🫁</div>
+      <h3>Thyroid Function Test (TFT)</h3>
+      <p>Evaluates how well your thyroid gland is working. Includes T3, T4, and TSH.</p>
+      <div class="tc-price">₹499</div>
+      <div class="tc-time">⏱ Report in 6–8 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-purple">🫀</div>
+      <h3>Kidney Function Test (KFT)</h3>
+      <p>Monitors kidney health through creatinine, urea, uric acid, and electrolyte levels.</p>
+      <div class="tc-price">₹449</div>
+      <div class="tc-time">⏱ Report in 6 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-pink">🧫</div>
+      <h3>Liver Function Test (LFT)</h3>
+      <p>Assesses liver health by checking enzymes, proteins, and bilirubin levels.</p>
+      <div class="tc-price">₹399</div>
+      <div class="tc-time">⏱ Report in 6 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-blue">🦠</div>
+      <h3>HbA1c (Diabetes 3-month avg)</h3>
+      <p>Shows your average blood sugar over the past 3 months. Key for diabetes management.</p>
+      <div class="tc-price">₹349</div>
+      <div class="tc-time">⏱ Report in 4 hours</div>
+    </div>
+    <div class="test-card">
+      <div class="tc-icon tc-orange">☀️</div>
+      <h3>Vitamin D & B12 Test</h3>
+      <p>Detects vitamin deficiencies that cause fatigue, bone pain, and immunity problems.</p>
+      <div class="tc-price">₹699</div>
+      <div class="tc-time">⏱ Report in 8 hours</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div style="text-align:center; max-width: 600px; margin: 0 auto;">
+    <div class="section-tag">📋 Process</div>
+    <div class="section-title" style="color:white">How It Works</div>
+    <p class="section-sub" style="margin: 0 auto;">Getting tested is simple, fast, and hassle-free with Ayushman.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">📞</div>
+      <h4>1. Book Online or Call</h4>
+      <p>Fill out our booking form or call us to schedule a visit or home collection at your preferred time.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">🏠</div>
+      <h4>2. Sample Collection</h4>
+      <p>Visit our lab or our certified phlebotomist comes to your home to collect the sample safely.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">🔬</div>
+      <h4>3. Lab Analysis</h4>
+      <p>Your sample is processed in our state-of-the-art, NABL-certified laboratory with strict quality control.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">📱</div>
+      <h4>4. Get Your Report</h4>
+      <p>Reports are delivered via WhatsApp, email, or you can download from our portal — usually within 4–6 hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="pkg-section" id="packages">
+  <div style="text-align:center; max-width: 600px; margin: 0 auto;">
+    <div class="section-tag">📦 Health Packages</div>
+    <div class="section-title">Save More, Know More</div>
+    <p class="section-sub" style="margin: 0 auto;">Comprehensive health checkup packages designed for every need and budget.</p>
+  </div>
+  <div class="pkg-grid">
+    <div class="pkg-card">
+      <h3>Basic Health Check</h3>
+      <p>Essential tests for a quick overall health snapshot</p>
+      <div class="pkg-price">₹599 <span>/ person</span></div>
+      <ul class="pkg-features">
+        <li>Complete Blood Count (CBC)</li>
+        <li>Blood Sugar (Fasting)</li>
+        <li>Urine Routine Test</li>
+        <li>Blood Pressure Check</li>
+        <li>Digital Report in 4 hrs</li>
+      </ul>
+      <a href="#contact" class="btn-book">Book This Package</a>
+    </div>
+    <div class="pkg-card featured">
+      <div class="popular-badge">⭐ Most Popular</div>
+      <h3 style="color:white">Comprehensive Health</h3>
+      <p>Full body checkup with 30+ parameters</p>
+      <div class="pkg-price">₹1,499 <span>/ person</span></div>
+      <ul class="pkg-features">
+        <li>CBC + Lipid Profile</li>
+        <li>Kidney & Liver Function</li>
+        <li>Thyroid (TSH)</li>
+        <li>Blood Sugar + HbA1c</li>
+        <li>Vitamin D & B12</li>
+        <li>Urine Analysis</li>
+        <li>Doctor Consultation Incl.</li>
+      </ul>
+      <a href="#contact" class="btn-book light">Book This Package</a>
+    </div>
+    <div class="pkg-card">
+      <h3>Diabetes Care Panel</h3>
+      <p>Designed for monitoring and managing diabetes</p>
+      <div class="pkg-price">₹899 <span>/ person</span></div>
+      <ul class="pkg-features">
+        <li>Fasting & PP Blood Sugar</li>
+        <li>HbA1c</li>
+        <li>Lipid Profile</li>
+        <li>Kidney Function Test</li>
+        <li>Urine Microalbumin</li>
+      </ul>
+      <a href="#contact" class="btn-book">Book This Package</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section" id="why">
+  <div class="why-grid">
+    <div class="why-left">
+      <div class="section-tag">🏆 Why Ayushman</div>
+      <div class="section-title">Trusted by Thousands of Families</div>
+      <p class="section-sub">We combine cutting-edge technology with compassionate care to deliver accurate, timely, and affordable diagnostics.</p>
+      <div class="why-features">
+        <div class="why-feat">
+          <div class="wf-icon">⚡</div>
+          <h4>Fast Turnaround</h4>
+          <p>Most reports ready within 4–6 hours of sample collection.</p>
+        </div>
+        <div class="why-feat">
+          <div class="wf-icon">🏠</div>
+          <h4>Home Collection</h4>
+          <p>Certified technicians at your doorstep, 7 days a week.</p>
+        </div>
+        <div class="why-feat">
+          <div class="wf-icon">💰</div>
+          <h4>Affordable Prices</h4>
+          <p>Transparent pricing with no hidden charges. EMI available.</p>
+        </div>
+        <div class="why-feat">
+          <div class="wf-icon">🔒</div>
+          <h4>100% Confidential</h4>
+          <p>Your health data is private and secured with encryption.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-right">
+      <div class="cert-card">
+        <div class="cert-icon">🏅</div>
+        <div>
+          <h4>NABL Accredited</h4>
+          <p>Accredited by National Accreditation Board for Testing & Calibration Laboratories for quality standards.</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">👨‍⚕️</div>
+        <div>
+          <h4>Expert Pathologists</h4>
+          <p>All reports reviewed by MBBS/MD qualified pathologists with 10+ years of experience.</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🤖</div>
+        <div>
+          <h4>Automated Analyzers</h4>
+          <p>Latest Sysmex & Roche equipment ensures precision in every single test result.</p>
+        </div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">📲</div>
+        <div>
+          <h4>Digital Reports</h4>
+          <p>Download, share, or print your reports anytime from your phone or computer.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section">
+  <div style="text-align:center; max-width:600px; margin:0 auto 10px;">
+    <div class="section-tag">💬 Reviews</div>
+    <div class="section-title">What Our Patients Say</div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Booked home collection at 8am, the technician was very professional. Got my CBC and lipid profile reports on WhatsApp by noon. Highly recommend!"</p>
+      <div class="testi-author">
+        <div class="avatar av1">RK</div>
+        <div>
+          <h5>Ranjit Khaidem</h5>
+          <p>Pathsala, Pathsala</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"The comprehensive package was great value. They checked everything and even included a free doctor consultation. Very happy with the service."</p>
+      <div class="testi-author">
+        <div class="avatar av2">SD</div>
+        <div>
+          <h5>Sunita Devi</h5>
+          <p>Barpeta, Pathsala</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★☆</div>
+      <p class="testi-text">"Very clean lab, friendly staff. My diabetic father uses them every 3 months for his HbA1c. Always accurate and affordable compared to other labs."</p>
+      <div class="testi-author">
+        <div class="avatar av3">AT</div>
+        <div>
+          <h5>Aheibam Tomba</h5>
+          <p>Pathsala, Pathsala</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div style="text-align:center;max-width:600px;margin:0 auto;">
+    <div class="section-tag">📅 Book Now</div>
+    <div class="section-title">Schedule Your Test</div>
+    <p class="section-sub" style="margin:0 auto">Fill out the form below and we'll confirm your appointment within 30 minutes.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Lab Address</h4>
+          <p>Ayushman Diagnostic Center, Opp.Hotel Atithya, Biswa Kalyani Bhawan, College Road, Pathsala</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div>
+          <h4>Call / WhatsApp</h4>
+          <p>+91 8011335359</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🏠</div>
+        <div>
+          <h4>Home Collection</h4>
+          <p>Available 7 days : 9AM - 7PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" placeholder="e.g. Ranjit Singh">
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" placeholder="+91 8011335359">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Test / Package</label>
+          <select>
+            <option>Select a test or package</option>
+            <option>Complete Blood Count (CBC) – ₹299</option>
+            <option>Blood Glucose Test – ₹149</option>
+            <option>Lipid Profile – ₹399</option>
+            <option>Thyroid Function Test – ₹499</option>
+            <option>Kidney Function Test – ₹449</option>
+            <option>Liver Function Test – ₹399</option>
+            <option>Basic Health Package – ₹599</option>
+            <option>Comprehensive Package – ₹1,499</option>
+            <option>Diabetes Care Panel – ₹899</option>
+            <option>Other (describe below)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Collection Type</label>
+          <select>
+            <option>Visit Lab</option>
+            <option>Home Collection (+₹50)</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Preferred Date & Time</label>
+        <input type="datetime-local">
+      </div>
+      <div class="form-group">
+        <label>Additional Notes</label>
+        <textarea placeholder="Any special instructions, address for home collection, etc."></textarea>
+      </div>
+      <button class="btn-submit" onclick="alert('✅ Booking received! We will confirm via WhatsApp within 30 minutes. Thank you!')">
+        📅 Confirm Booking
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:12px">
+        <div class="logo-icon">🔬</div>
+        Ayushman <span>Diagnostics</span>
+      </div>
+      <p>NABL accredited diagnostic laboratory providing accurate, affordable, and timely health testing for families across Pathsala.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tests</h4>
+      <ul>
+        <li><a href="#">Blood Count (CBC)</a></li>
+        <li><a href="#">Sugar / Glucose</a></li>
+        <li><a href="#">Lipid Profile</a></li>
+        <li><a href="#">Thyroid Tests</a></li>
+        <li><a href="#">Kidney & Liver</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Home Collection</a></li>
+        <li><a href="#">Health Packages</a></li>
+        <li><a href="#">Corporate Health</a></li>
+        <li><a href="#">Doctor Referrals</a></li>
+        <li><a href="#">Digital Reports</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Ayushman Diagnostics. All rights reserved.</p>
+    <p style="color:#1e3a5f">Made with ❤️ for healthier communities</p>
+  </div>
+</footer>
+
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('sidebar-overlay');
+        const sidebarLinks = document.querySelectorAll('.sidebar-link');
+
+        function toggleMenu() {
+            sidebar.classList.toggle('open');
+            overlay.classList.toggle('visible');
+            menuBtn.classList.toggle('active');
+            
+            // Prevent scrolling when menu is open
+            if (sidebar.classList.contains('open')) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        closeBtn.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+
+        // Close menu when clicking links and smooth scroll
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                toggleMenu();
+
+                if (targetElement) {
+                    setTimeout(() => {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }, 350); // Wait for sidebar to close partially
+                }
+            });
+        });
+
+        // --- Reactive Particle Grid (Canvas) ---
+        const canvas = document.createElement('canvas');
+        canvas.id = 'particle-canvas';
+        document.body.prepend(canvas);
+        const ctx = canvas.getContext('2d');
+
+        let particles = [];
+        const mouse = { x: null, y: null, radius: 80 }; // Smaller interaction radius
+
+        class Particle {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.baseX = x;
+                this.baseY = y;
+                this.size = Math.random() * 2 + 1; // Slightly varied sizes
+                this.density = (Math.random() * 10) + 2; // Lower density for subtle move
+            }
+            draw() {
+                ctx.fillStyle = 'rgba(237, 28, 36, 0.22)'; // Slightly more intense for glow through glass
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.closePath();
+                ctx.fill();
+            }
+            update() {
+                let dx = mouse.x - this.x;
+                let dy = mouse.y - this.y;
+                let distance = Math.sqrt(dx * dx + dy * dy);
+                
+                if (distance < mouse.radius) {
+                    let forceDirectionX = dx / distance;
+                    let forceDirectionY = dy / distance;
+                    let maxDistance = mouse.radius;
+                    let force = (maxDistance - distance) / maxDistance;
+                    
+                    // Nudge "just a little bit"
+                    let directionX = forceDirectionX * force * this.density * 0.4;
+                    let directionY = forceDirectionY * force * this.density * 0.4;
+
+                    this.x -= directionX;
+                    this.y -= directionY;
+                } else {
+                    if (this.x !== this.baseX) {
+                        let dx = this.x - this.baseX;
+                        this.x -= dx / 20; // Slower, smoother return
+                    }
+                    if (this.y !== this.baseY) {
+                        let dy = this.y - this.baseY;
+                        this.y -= dy / 20;
+                    }
+                }
+            }
+        }
+
+        function init() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            particles = [];
+            
+            const numberOfParticles = 500; // Increased density for full-page feel
+            for (let i = 0; i < numberOfParticles; i++) {
+                let x = Math.random() * canvas.width;
+                let y = Math.random() * canvas.height;
+                particles.push(new Particle(x, y));
+            }
+        }
+
+        window.addEventListener('mousemove', function(event) {
+            mouse.x = event.clientX;
+            mouse.y = event.clientY;
+        });
+
+        window.addEventListener('resize', function() {
+            init();
+        });
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].draw();
+                particles[i].update();
+            }
+            requestAnimationFrame(animate);
+        }
+
+        init();
+        animate();
+    </script>
+</body>
+
+</html>

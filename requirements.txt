@@ -1,0 +1,8 @@
+# Project Dependencies
+# --------------------
+# Currently, this project is built using native HTML, CSS, and Google Fonts.
+# There are no external Python or Node.js dependencies required to run this site.
+# 
+# To view the website, you can simply open `index.html` in any web browser!
+# 
+# (This file will be updated if we decide to add a backend server or external frameworks later).
